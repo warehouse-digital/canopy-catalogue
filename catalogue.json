@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "com.yourname.canopy.pack.forest",
+      "name": "Forest at Night",
+      "description": "Distant owls, wind through pines, a gentle stream.",
+      "price_label": "£2.99",
+      "product_id": "com.yourname.canopy.pack.forest",
+      "artwork_url": "https://yourusername.github.io/canopy-catalogue/packs/forest/artwork.jpg",
+      "download_url": "https://yourusername.github.io/canopy-catalogue/packs/forest/forest.zip",
+      "size_mb": 48,
+      "tags": ["nature", "water"]
+    }
+  ]
+}
